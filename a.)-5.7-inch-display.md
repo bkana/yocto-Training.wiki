@@ -1,0 +1,1 @@
+# Bus 001 Device 002: ID 18d1:0d02 Google Inc. Celkon A88
